@@ -3,7 +3,7 @@ Doivent rater :
 - estre5 : le lemma n'est pas autorisé
 - amis/ami/NOMB.=s|GENRE=m|CAS=n|TEMPS=pst : la morph n'est pas autorisée
 - PROperce : la POS n'est pas autorisée
--`on	on	PROimp	CAS=n|Pers.=3` doit faillir si la configuration `2	FORBIDDEN	POS	MORPH	PROind	PERS\.=` est chargée
+- `on	on	PROimp	CAS=n|Pers.=3` doit faillir si la configuration `2	FORBIDDEN	POS	MORPH	PROind	PERS\.=` est chargée
   - En effet, cela interdit d'avoir `PERS` dans sa `morph` quand sa `POS` est égale à `PROind`
 - `de	de	PRE	NOMB.=s|CAS=n` doit faillir si `1	ALLOWED_ONLY	POS	MORPH	PRE	MORPH=Empty` est dans la configuration
   - En effet, cela autorise uniquement la valeur `MORPH=empty` en `morph` quand `PRE` est en `POS`
