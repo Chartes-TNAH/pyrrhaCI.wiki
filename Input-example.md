@@ -8,6 +8,12 @@ Doivent rater :
 - `de	de	PRE	NOMB.=s|CAS=n` doit faillir si `1	ALLOWED_ONLY	POS	MORPH	PRE	MORPH=Empty` est dans la configuration
   - En effet, cela autorise uniquement la valeur `MORPH=empty` en `morph` quand `PRE` est en `POS`
 
+Règles : 
+```tsv
+1 ALLOWED_ONLY POS MORPH PRE MORPH=Empty
+2	FORBIDDEN	POS	MORPH	PROind	PERS\.=
+```
+
 Chacune de ces règles peut être annulée via : 
 
 ```yaml
